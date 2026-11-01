@@ -22,24 +22,24 @@ export default function ConcertsPage() {
         <Image
               src="/images/concerts/poster-garmoniya2.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={700}
-              height={1000}
+              width={900}
+              height={1200}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             />
 
           <Image
               src="/images/concerts/poster-mayak.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={700}
-              height={1000}
+              width={900}
+              height={1200}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             />
 
             <Image
               src="/images/concerts/poster-druzhny-bereg.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={700}
-              height={1000}
+              width={900}
+              height={1200}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             /> 
 
