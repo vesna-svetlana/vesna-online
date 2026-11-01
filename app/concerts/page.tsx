@@ -16,33 +16,32 @@ export default function ConcertsPage() {
 
         <div className="bg-white rounded-3xl shadow-lg p-10 border-l-8 border-red-800">
 
-          <div className="flex justify-center mb-10">
+          <div className="flex justify-center mb-10"
 
-      
-            <Image
-              src="/images/concerts/poster-molokovo.jpg"
-              alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={900}
-              height={1200}
-              className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
-            />
 
-            <Image
+        <Image
               src="/images/concerts/poster-garmoniya2.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={900}
-              height={1200}
+              width={700}
+              height={1000}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             />
 
-<Image
+          <Image
               src="/images/concerts/poster-mayak.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
-              width={900}
-              height={1200}
+              width={700}
+              height={1000}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             />
-            
+
+            <Image
+              src="/images/concerts/poster-druzhny-bereg.jpg"
+              alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
+              width={700}
+              height={1000}
+              className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
+            /> 
 
           </div>
 
