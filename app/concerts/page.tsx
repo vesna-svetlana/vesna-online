@@ -18,8 +18,8 @@ export default function ConcertsPage() {
 
           <div className="flex justify-center mb-10"
 
-            <Image
-              src="/images/concerts/poster-druzhny-bereg.jpg"
+        <Image
+              src="/images/concerts/poster-mayak-raos.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
               width={900}
               height={1200}
@@ -27,7 +27,6 @@ export default function ConcertsPage() {
             /> 
 
           </div>
-
 
           <h2 className="text-5xl font-serif text-center text-red-900 mb-10">
             🌸 Приглашаем на праздник русской песни!
