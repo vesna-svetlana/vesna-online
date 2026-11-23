@@ -18,13 +18,21 @@ export default function ConcertsPage() {
 
           <div className="flex justify-center mb-10"
 
-<Image
+        <Image
               src="/images/concerts/poster-druzhny-bereg1.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
               width={900}
               height={1200}
               className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
             />  
+
+            <Image
+              src="/images/concerts/poster-dk1.jpg"
+              alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
+              width={900}
+              height={1200}
+              className="rounded-3xl shadow-xl w-full max-w-3xl object-contain"
+            /> 
 
                  <Image
               src="/images/concerts/poster-mayak-raos.jpg"
