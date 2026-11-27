@@ -16,7 +16,7 @@ export default function ConcertsPage() {
 
         <div className="bg-white rounded-3xl shadow-lg p-10 border-l-8 border-red-800">
 
-          <div className="flex justify-center mb-10"
+          <div className="flex justify-center mb-10">
 
         <Image
               src="/images/concerts/poster-druzhny-bereg1.jpg"
