@@ -19,7 +19,7 @@ export default function ConcertsPage() {
           <div className="flex justify-center mb-10">
 
         <Image
-              src="/images/concerts/poster-druzhny-bereg1.jpg"
+              src="/images/concerts/poster-zabota3.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
               width={900}
               height={1200}
@@ -27,7 +27,7 @@ export default function ConcertsPage() {
             />  
 
             <Image
-              src="/images/concerts/poster-dk1.jpg"
+              src="/images/concerts/poster-garmoniya3.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
               width={900}
               height={1200}
@@ -35,7 +35,7 @@ export default function ConcertsPage() {
             /> 
 
                  <Image
-              src="/images/concerts/poster-mayak-raos.jpg"
+              src="/images/concerts/poster-mayak-ilyinka3.jpg"
               alt="Афиша выступления ансамбля народной песни «ВЕСНА»"
               width={900}
               height={1200}
